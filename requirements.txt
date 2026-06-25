@@ -1,0 +1,6 @@
+numpy>=1.24
+networkx>=3.1
+sentence-transformers>=2.2
+requests>=2.31
+# Optional drop-in for the vector index (the code ships a NumPy store by default):
+# chromadb>=0.4

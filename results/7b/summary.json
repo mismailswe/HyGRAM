@@ -1,0 +1,76 @@
+{
+  "conditions": {
+    "no_memory": {
+      "accuracy": 0,
+      "accuracy_ci95": 0.0,
+      "hallucination": 0,
+      "f1": 0.0033,
+      "latency_ms": 0.0,
+      "per_category": {
+        "multi_hop": 0,
+        "open_domain": 0,
+        "single_hop": 0,
+        "temporal": 0
+      }
+    },
+    "vector_only": {
+      "accuracy": 26.0,
+      "accuracy_ci95": 12.16,
+      "hallucination": 4.0,
+      "f1": 0.1165,
+      "latency_ms": 8.75,
+      "per_category": {
+        "multi_hop": 38.1,
+        "open_domain": 16.67,
+        "single_hop": 0,
+        "temporal": 19.05
+      }
+    },
+    "graph_only": {
+      "accuracy": 6.0,
+      "accuracy_ci95": 6.58,
+      "hallucination": 2.0,
+      "f1": 0.0498,
+      "latency_ms": 1037.42,
+      "per_category": {
+        "multi_hop": 4.76,
+        "open_domain": 33.33,
+        "single_hop": 0,
+        "temporal": 0
+      }
+    },
+    "hygram": {
+      "accuracy": 8.0,
+      "accuracy_ci95": 7.52,
+      "hallucination": 2.0,
+      "f1": 0.0937,
+      "latency_ms": 1046.84,
+      "per_category": {
+        "multi_hop": 9.52,
+        "open_domain": 0,
+        "single_hop": 50.0,
+        "temporal": 4.76
+      }
+    },
+    "hygram_no_temporal": {
+      "accuracy": 8.0,
+      "accuracy_ci95": 7.52,
+      "hallucination": 0,
+      "f1": 0.0938,
+      "latency_ms": 1018.04,
+      "per_category": {
+        "multi_hop": 9.52,
+        "open_domain": 0,
+        "single_hop": 50.0,
+        "temporal": 4.76
+      }
+    }
+  },
+  "categories": [
+    "multi_hop",
+    "open_domain",
+    "single_hop",
+    "temporal"
+  ],
+  "n_rows": 250
+}

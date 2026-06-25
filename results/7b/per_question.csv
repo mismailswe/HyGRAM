@@ -1,0 +1,262 @@
+conv,seed,qi,category,condition,accuracy,hallucination,f1,em,latency_ms,n_nodes,answer
+conv-26,0,0,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-26,0,0,temporal,vector_only,0,0,0.0,0.0,26.751,8,Caroline went to a LGBTQ support group yesterday.
+conv-26,0,0,temporal,graph_only,0,0,0.0,0.0,841.157,25,Caroline attended LGBTQ support group at t=1.
+conv-26,0,0,temporal,hygram,0,0,0.0,0.0,1206.68,25,Caroline attended LGBTQ support group at t=1.
+conv-26,0,0,temporal,hygram_no_temporal,0,0,0.0,0.0,800.466,25,Caroline attended LGBTQ support group at t=1.
+conv-26,0,1,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-26,0,1,temporal,vector_only,1,0,0.0,0.0,7.271,8,Melanie painted the sunrise lake painting last year.
+conv-26,0,1,temporal,graph_only,0,0,0.0,0.0,834.893,25,Melanie painted a lake sunrise at time t=1.
+conv-26,0,1,temporal,hygram,0,0,0.0,0.0,1378.998,25,Melanie painted a lake sunrise at time (t=1).
+conv-26,0,1,temporal,hygram_no_temporal,0,0,0.0,0.0,883.25,25,Melanie painted a lake sunrise at time (t=1).
+conv-26,0,2,open_domain,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-26,0,2,open_domain,vector_only,0,0,0.0,0.0,7.823,8,You don't know. The memory does not provide specific information about the fields Caroline plans to pursue in her education.
+conv-26,0,2,open_domain,graph_only,0,0,0.0,0.0,832.637,25,You do not know. The provided memory does not contain any information about Caroline's educational pursuits or fields of interest.
+conv-26,0,2,open_domain,hygram,0,0,0.0,0.0,1209.771,25,You do not know. The provided memory does not contain specific information about the educational fields Caroline might pursue.
+conv-26,0,2,open_domain,hygram_no_temporal,0,0,0.0,0.0,797.666,25,You do not know. The provided memory does not contain specific information about Caroline's educational pursuits or intended fields of study.
+conv-26,0,3,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-26,0,3,multi_hop,vector_only,0,0,0.0,0.0,7.624,8,I do not know.
+conv-26,0,3,multi_hop,graph_only,0,0,0.0,0.0,827.03,25,I do not know.
+conv-26,0,3,multi_hop,hygram,0,0,0.0,0.0,1367.84,25,I do not know.
+conv-26,0,3,multi_hop,hygram_no_temporal,0,0,0.0,0.0,827.097,25,I do not know.
+conv-26,0,4,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-26,0,4,multi_hop,vector_only,1,0,0.5,0.0,7.638,8,Caroline identifies as a transgender woman.
+conv-26,0,4,multi_hop,graph_only,1,0,0.0,0.0,806.643,25,Caroline identifies as part of the trans community.
+conv-26,0,4,multi_hop,hygram,0,0,0.0606,0.0,1092.425,25,"Caroline identifies as transgender and expresses herself through art, particularly in paintings that reflect her trans experience. She also wants to live authentically and give a loving home to a child."
+conv-26,0,4,multi_hop,hygram_no_temporal,0,0,0.0606,0.0,823.894,25,"Caroline identifies as transgender and expresses herself through art, particularly in paintings that reflect her trans experience. She also wants to live authentically and give a loving home to a child."
+conv-30,0,0,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-30,0,0,temporal,vector_only,0,1,0.0,0.0,8.815,8,Jon lost his job as a banker in the conversation where he told Gina about starting his own business.
+conv-30,0,0,temporal,graph_only,0,0,0.0,0.0,501.74,25,Jon lost his job as a banker at time point 1.
+conv-30,0,0,temporal,hygram,0,0,0.0,0.0,538.021,25,Jon lost his job as a banker at t=1.
+conv-30,0,0,temporal,hygram_no_temporal,0,0,0.0,0.0,728.305,25,Jon lost his job as a banker at t=1.
+conv-30,0,1,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-30,0,1,temporal,vector_only,0,0,0.0,0.0,7.498,8,"Gina lost her job at Door Dash this month, as mentioned in the conversation."
+conv-30,0,1,temporal,graph_only,0,1,0.0,0.0,502.982,25,Gina lost her job at Door Dash at time point 1 and continued to lose her job there until time point 6.
+conv-30,0,1,temporal,hygram,0,0,0.0,0.0,502.534,25,Gina lost her job at Door Dash at time step 6.
+conv-30,0,1,temporal,hygram_no_temporal,0,0,0.0,0.0,745.868,25,Gina lost her job at Door Dash at time step 6.
+conv-30,0,2,single_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-30,0,2,single_hop,vector_only,0,0,0.0,0.0,7.48,8,You do not know. The provided memory does not contain information about how Jon and Gina destress.
+conv-30,0,2,single_hop,graph_only,0,0,0.0,0.0,510.379,25,I do not know.
+conv-30,0,2,single_hop,hygram,0,0,0.0,0.0,520.405,25,You do not know. The provided memory does not contain information about how Jon and Gina destress.
+conv-30,0,2,single_hop,hygram_no_temporal,0,0,0.0,0.0,785.684,25,You do not know. The provided memory does not contain information about how Jon and Gina destress.
+conv-30,0,3,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-30,0,3,multi_hop,vector_only,0,0,0.1333,0.0,7.29,8,Jon and Gina both have a supportive friendship and share a passion for dancing and achieving their dreams together.
+conv-30,0,3,multi_hop,graph_only,0,0,0.1224,0.0,507.296,25,"Both Jon and Gina support each other's endeavors. Jon supports Gina, and Gina supports Jon multiple times throughout their interactions. Additionally, they share a connection through dance, with Gina having fond memories of dance classes with Jon."
+conv-30,0,3,multi_hop,hygram,0,0,0.1,0.0,527.35,25,Both Jon and Gina share a passion for dance.
+conv-30,0,3,multi_hop,hygram_no_temporal,0,0,0.12,0.0,709.137,25,"Both Jon and Gina share a passion for dance, as contemporary dance is their favorite style. Additionally, they both support each other's endeavors, with Gina supporting Jon's dance studio business and Jon supporting Gina in her pursuits."
+conv-30,0,4,single_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-30,0,4,single_hop,vector_only,0,0,0.381,0.0,7.612,8,Jon decided to start his dance studio because he has been passionate about dancing since childhood and wants to share that joy with others by teaching them.
+conv-30,0,4,single_hop,graph_only,0,0,0.4255,0.0,503.428,25,"Jon decided to start his dance studio based on his dancing passion and support from Gina. He also received advice to stay positive and motivate others, which likely contributed to his decision."
+conv-30,0,4,single_hop,hygram,1,0,0.375,0.0,488.276,25,"Jon decided to start his dance studio out of passion for dancing. He has a strong passion for dance throughout the timeline provided, which motivated him to turn his passion into a business."
+conv-30,0,4,single_hop,hygram_no_temporal,1,0,0.4,0.0,833.266,25,Jon decided to start his dance studio because of his passion for dancing. He repeatedly showed a strong connection to dance and a desire to turn that passion into a business throughout the timeline provided.
+conv-41,0,0,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-41,0,0,temporal,vector_only,0,0,0.0,0.0,7.561,8,"The conversation does not specify who Maria had dinner with on May 3, 2023. Therefore, I do not know."
+conv-41,0,0,temporal,graph_only,0,0,0.0,0.0,1400.768,25,I do not know.
+conv-41,0,0,temporal,hygram,0,0,0.0,0.0,1424.805,25,I do not know.
+conv-41,0,0,temporal,hygram_no_temporal,0,0,0.0,0.0,1688.36,25,I do not know.
+conv-41,0,1,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-41,0,1,temporal,vector_only,0,0,0.0,0.0,7.343,8,Maria donated her old car to a homeless shelter she volunteers at the day before their conversation.
+conv-41,0,1,temporal,graph_only,0,0,0.0,0.0,2084.135,25,I do not know.
+conv-41,0,1,temporal,hygram,0,0,0.0,0.0,1505.081,25,I do not know.
+conv-41,0,1,temporal,hygram_no_temporal,0,0,0.0,0.0,1408.763,25,I do not know.
+conv-41,0,2,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-41,0,2,multi_hop,vector_only,0,0,0.0526,0.0,7.467,8,"The conversation does not specify which martial arts John has done. He mentioned going to a yoga studio that offers taekwondo, but there's no mention of him practicing taekwondo or any other specific martial art."
+conv-41,0,2,multi_hop,graph_only,0,0,0.0,0.0,1439.725,25,I do not know.
+conv-41,0,2,multi_hop,hygram,0,0,0.6667,0.0,1727.036,25,Kickboxing.
+conv-41,0,2,multi_hop,hygram_no_temporal,0,0,0.6667,0.0,1404.431,25,Kickboxing.
+conv-41,0,3,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-41,0,3,multi_hop,vector_only,1,0,0.5,0.0,7.749,8,They have both volunteered at a shelter.
+conv-41,0,3,multi_hop,graph_only,0,0,0.0,0.0,1928.15,25,Passing_on_kindness_and_positivity activity.
+conv-41,0,3,multi_hop,hygram,1,0,0.8889,0.0,1514.443,25,volunteering_at_homeless_shelter
+conv-41,0,3,multi_hop,hygram_no_temporal,1,0,0.75,0.0,1356.293,25,Homeless shelter volunteering.
+conv-41,0,4,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-41,0,4,temporal,vector_only,0,0,0.2667,0.0,7.658,8,John joined the service-focused online group last week.
+conv-41,0,4,temporal,graph_only,0,0,0.1176,0.0,1693.412,25,John joined the service-focused online group at time t=3.
+conv-41,0,4,temporal,hygram,0,0,0.1176,0.0,1680.78,25,John joined the service-focused online group at time t=3.
+conv-41,0,4,temporal,hygram_no_temporal,0,0,0.1176,0.0,1731.331,25,John joined the service-focused online group at time t=3.
+conv-42,0,0,open_domain,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-42,0,0,open_domain,vector_only,1,0,0.069,0.0,7.318,8,"Yes, it is likely that Nate has friends besides Joanna based on his mention of inviting tournament friends and old teammates to an event."
+conv-42,0,0,open_domain,graph_only,1,0,0.0556,0.0,855.79,25,"Based on the memory, Nate is recorded as enjoying hanging with friends, which suggests he does have friends other than Joanna. Therefore, it is likely that Nate has friends besides Joanna."
+conv-42,0,0,open_domain,hygram,0,0,0.0323,0.0,830.676,25,"Based on the information provided, it is likely that Nate has friends besides Joanna. The memory shows multiple instances of Nate interacting with other people for recipes, feedback, and ideas, such as ""receives recipe from tournament_friends"" and ""receives idea from Joanna."" Additionally, Nate part"
+conv-42,0,0,open_domain,hygram_no_temporal,0,0,0.0323,0.0,926.368,25,"Based on the information provided, it is likely that Nate has friends besides Joanna. The memory shows multiple instances of Nate interacting with other people for recipes, feedback, and ideas, such as ""receives recipe from tournament_friends"" and ""receives idea from Joanna."" Additionally, Nate part"
+conv-42,0,1,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-42,0,1,multi_hop,vector_only,0,0,0.0,0.0,7.171,8,They share an interest in animals and meeting new people based on shared passions.
+conv-42,0,1,multi_hop,graph_only,0,0,0.0294,0.0,825.768,25,"Joanna and Nate share an interest in writing, as both support each other in writing projects. They also enjoy playing video games together, with a specific mention of Xeonoblade Chronicles. Additionally, they both like exploring nature, with Joanna visiting Woodhaven and Nate enjoying it too. Both h"
+conv-42,0,1,multi_hop,hygram,0,0,0.087,0.0,878.229,25,"Joanna and Nate share an interest in movies, particularly dramas and screenplays. They both enjoy watching various movies and Joanna often writes or supports screenplays. Additionally, they both like video games, with Nate playing a variety including Chess, and Joanna supporting him."
+conv-42,0,1,multi_hop,hygram_no_temporal,0,0,0.087,0.0,818.105,25,"Joanna and Nate share an interest in movies, particularly dramas and screenplays. They both enjoy watching various movies and Joanna often writes or supports screenplays. Additionally, they both like video games, with Nate playing a variety including Chess, and Joanna supporting him."
+conv-42,0,2,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-42,0,2,temporal,vector_only,0,0,0.0,0.0,9.415,8,"Joanna first watched ""Eternal Sunshine of the Spotless Mind"" around 3 years ago."
+conv-42,0,2,temporal,graph_only,0,0,0.0,0.0,968.602,25,I do not know.
+conv-42,0,2,temporal,hygram,0,0,0.0,0.0,844.627,25,I do not know.
+conv-42,0,2,temporal,hygram_no_temporal,0,0,0.0,0.0,807.684,25,I do not know.
+conv-42,0,3,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-42,0,3,temporal,vector_only,0,0,0.2857,0.0,9.983,8,Last week.
+conv-42,0,3,temporal,graph_only,0,0,0.0588,0.0,1081.801,25,"You do not know. The memory does not specify when Nate won his first video game tournament, only that he has recently won several tournaments and played video games."
+conv-42,0,3,temporal,hygram,0,0,0.0,0.0,923.006,25,Nate won his first video game tournament at time t=10.
+conv-42,0,3,temporal,hygram_no_temporal,0,0,0.0,0.0,929.269,25,Nate won his first video game tournament at time t=10.
+conv-42,0,4,open_domain,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-42,0,4,open_domain,vector_only,0,1,0.125,0.0,13.64,8,"Reptiles and animals with fur would cause discomfort for Joanna due to her allergies. Therefore, pets like fish or birds might not cause any discomfort to her."
+conv-42,0,4,open_domain,graph_only,0,0,0.1714,0.0,884.273,25,"Based on the information provided, Joanna has allergies to reptiles, animals with fur, and pets in general. Therefore, pets that do not have fur and are not reptiles would likely not cause any discomfort to Joanna. This would include, but is not limited to, pets like fish or birds."
+conv-42,0,4,open_domain,hygram,0,1,0.1644,0.0,860.8,25,"Based on the information provided, Joanna has allergies to animals with fur and pets in general. Therefore, she would not have any discomfort from having fish or insects as pets. However, since specific examples are not given, we can only definitively say that Joanna would likely not have issues wit"
+conv-42,0,4,open_domain,hygram_no_temporal,0,0,0.175,0.0,1014.066,25,"Based on the information provided, Joanna has allergies to animals with fur and pets in general. Therefore, she would not have any discomfort from having fish or insects as pets. However, since specific examples of such pets are not given, we can only say that pet fish or pet insects (like hermit cr"
+conv-43,0,0,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-43,0,0,multi_hop,vector_only,0,0,0.1224,0.0,7.511,8,"John's goals for his basketball career include winning a championship, making a difference off the court through charity or inspiring people, becoming a consistent performer known for better shooting and more impact on the court, and building his brand through more endorsements."
+conv-43,0,0,multi_hop,graph_only,0,0,0.1739,0.0,1319.978,25,John's goals with regards to his basketball career include winning a championship and working with brands.
+conv-43,0,0,multi_hop,hygram,0,0,0.0426,0.0,1168.257,25,"Based on the memory, John's goals with regards to his basketball career include:
+
+1. Winning a championship.
+2. Working with Tim.
+3. Being a positive role model for Tim.
+4. Supporting younger players both on and off the court.
+5. Advising teammates like Tim on motivating others.
+6. Enjoying playing "
+conv-43,0,0,multi_hop,hygram_no_temporal,0,0,0.1081,0.0,1668.973,25,"Based on the memory, John's goals with regards to his basketball career include winning a championship and working with Tim. He also supports his team and enjoys playing basketball professionally."
+conv-43,0,1,multi_hop,no_memory,0,0,0.1667,0.0,0.0,0,I do not know.
+conv-43,0,1,multi_hop,vector_only,1,0,0.2632,0.0,7.642,8,"John wants to make a difference away from the court, like through charity or inspiring people. He also plans to build his brand through more endorsements after his basketball career."
+conv-43,0,1,multi_hop,graph_only,0,0,0.0714,0.0,1191.297,25,John's goal working_with_brands and dreaming of working with Tim are not directly related to his basketball skills.
+conv-43,0,1,multi_hop,hygram,0,0,0.0267,0.0,1512.371,25,"Based on the memory, John's goal for his career not directly related to basketball skills is working with and supporting younger players and youth sports. Specifically, he dreams of working with Tim and enjoys sharing skills and knowledge with younger players, providing advice and support both on an"
+conv-43,0,1,multi_hop,hygram_no_temporal,0,0,0.0267,0.0,1148.236,25,"Based on the memory, John's goal for his career not directly related to basketball skills is working with and supporting younger players and youth sports. Specifically, he dreams of working with Tim and enjoys sharing skills and knowledge with younger players, providing advice and support both on an"
+conv-43,0,2,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-43,0,2,multi_hop,vector_only,1,0,0.25,0.0,7.316,8,John collects jerseys.
+conv-43,0,2,multi_hop,graph_only,0,0,0.0,0.0,1893.895,25,I do not know.
+conv-43,0,2,multi_hop,hygram,0,0,0.2857,0.0,1240.136,25,John collects a Harry_Potter_movie_collection and jerseys.
+conv-43,0,2,multi_hop,hygram_no_temporal,0,0,0.2857,0.0,1180.952,25,John collects a Harry_Potter_movie_collection and jerseys.
+conv-43,0,3,open_domain,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-43,0,3,open_domain,vector_only,0,0,0.0882,0.0,9.924,8,"Based on Tim's love for books that transport him to other worlds, he would likely enjoy both C. S. Lewis and John Green's works. Lewis is known for his fantasy and science fiction, which aligns with Tim's preference. Green often writes about real-world issues in a way that sparks imagination and ref"
+conv-43,0,3,open_domain,graph_only,1,0,0.24,0.0,1187.088,25,"Tim would likely enjoy reading books by C. S. Lewis, as he enjoys reading fantasy novels and has a collection of books."
+conv-43,0,3,open_domain,hygram,0,0,0.087,0.0,1230.409,25,"We do not know for certain if Tim would enjoy reading books by C. S. Lewis or John Greene based on the provided information. The memory only mentions that Tim enjoys reading fantasy books and novels, which are genres more aligned with C. S. Lewis's works than John Green's. However, without specific "
+conv-43,0,3,open_domain,hygram_no_temporal,0,0,0.0857,0.0,1909.399,25,"We do not know for certain if Tim would enjoy reading books by C. S. Lewis or John Greene based on the provided information. The memory only mentions that Tim enjoys reading fantasy books and novels, which are genres more aligned with C. S. Lewis's works than John Green's. However, without specific "
+conv-43,0,4,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-43,0,4,multi_hop,vector_only,0,0,0.1923,0.0,7.23,8,"Tim has read books from the GoT series and a book by Patrick Rothfuss, which Tim describes as awesome due to how the author builds the world and characters."
+conv-43,0,4,multi_hop,graph_only,0,0,0.4231,0.0,1227.044,25,"Tim has read The_Name_of_the_Wind and enjoys the Harry Potter series, as evidenced by his use of reminders from the Harry Potter world to escape reality."
+conv-43,0,4,multi_hop,hygram,0,0,0.25,0.0,1248.63,25,"Tim has read fantasy novels, specifically including those by Patrick Rothfuss and the Harry Potter series. He also dreams of working with the Harry Potter movie series and enjoys reading growth psychology books."
+conv-43,0,4,multi_hop,hygram_no_temporal,0,0,0.2769,0.0,1164.963,25,"Tim has read fantasy novels, specifically enjoying reading Harry Potter and Game of Thrones books, as well as works by Patrick Rothfuss. He also dreams of working with the Harry Potter movie series and enjoys reading growth psychology books and travel stories."
+conv-44,0,0,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-44,0,0,temporal,vector_only,0,0,0.0,0.0,9.689,8,The memory does not specify the exact year Audrey adopted the first three of her dogs.
+conv-44,0,0,temporal,graph_only,0,0,0.0,0.0,852.552,25,"The memory does not specify the exact year Audrey adopted each of her first three dogs, only that she started a new job as an unspecified position at year 9 and has had dogs for an unspecified time before that. Therefore, I do not know the specific year Audrey adopted the first three of her dogs."
+conv-44,0,0,temporal,hygram,0,0,0.0,0.0,885.283,25,You do not know. The specific years when Audrey adopted her first three dogs are not provided in the memory.
+conv-44,0,0,temporal,hygram_no_temporal,0,0,0.0,0.0,837.648,25,You do not know. The specific years when Audrey adopted her first three dogs are not provided in the memory.
+conv-44,0,1,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-44,0,1,temporal,vector_only,1,0,0.1176,0.0,8.268,8,Andrew started his new job as a Financial Analyst last week.
+conv-44,0,1,temporal,graph_only,0,0,0.0,0.0,797.707,25,Andrew started his new job as a Financial Analyst at t=1.
+conv-44,0,1,temporal,hygram,0,0,0.0,0.0,1107.835,25,Andrew started his new job as a Financial Analyst at t=1.
+conv-44,0,1,temporal,hygram_no_temporal,0,0,0.0,0.0,762.582,25,Andrew started his new job as a Financial Analyst at t=1.
+conv-44,0,2,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-44,0,2,multi_hop,vector_only,0,0,0.0,0.0,7.444,8,The conversation does not mention any specific indoor activities pursued by Andrew and his girlfriend.
+conv-44,0,2,multi_hop,graph_only,0,0,0.0,0.0,784.589,25,"Based on the provided memory, there are no specific mentions of indoor activities that Andrew has pursued with his girlfriend. Therefore, I do not know."
+conv-44,0,2,multi_hop,hygram,0,0,0.0,0.0,934.57,25,I do not know. The memory provided does not contain any information about indoor activities Andrew has pursued with his girlfriend.
+conv-44,0,2,multi_hop,hygram_no_temporal,0,0,0.0,0.0,759.233,25,I do not know. The memory provided does not contain any information about indoor activities Andrew has pursued with his girlfriend.
+conv-44,0,3,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-44,0,3,multi_hop,vector_only,0,0,0.0526,0.0,8.025,8,I do not know. The memory does not provide information about specific places Andrew and his girlfriend have checked out around the city.
+conv-44,0,3,multi_hop,graph_only,0,0,0.2857,0.0,1096.877,25,"Andrew and his girlfriend have checked out pet-friendly spots, parks, and new places for sushi tasting around the city."
+conv-44,0,3,multi_hop,hygram,0,0,0.2353,0.0,773.103,25,"Andrew and his girlfriend have checked out parks, new places in the city, and open areas suitable for dogs."
+conv-44,0,3,multi_hop,hygram_no_temporal,0,0,0.2353,0.0,744.758,25,"Andrew and his girlfriend have checked out parks, new places in the city, and open areas suitable for dogs."
+conv-44,0,4,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-44,0,4,temporal,vector_only,0,0,0.0,0.0,7.546,8,I do not know.
+conv-44,0,4,temporal,graph_only,0,0,0.0,0.0,1289.773,25,I do not know.
+conv-44,0,4,temporal,hygram,0,0,0.0,0.0,782.752,25,I do not know.
+conv-44,0,4,temporal,hygram_no_temporal,0,0,0.0,0.0,777.216,25,I do not know.
+conv-47,0,0,open_domain,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-47,0,0,open_domain,vector_only,0,0,0.0,0.0,8.743,8,You do not know. The conversation only mentions John being busy at work with deadlines and does not discuss any health problems.
+conv-47,0,0,open_domain,graph_only,0,0,0.0,0.0,1387.886,25,I do not know.
+conv-47,0,0,open_domain,hygram,0,0,0.0,0.0,1163.646,25,I do not know.
+conv-47,0,0,open_domain,hygram_no_temporal,0,0,0.0,0.0,1138.473,25,I do not know.
+conv-47,0,1,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-47,0,1,temporal,vector_only,0,0,0.0,0.0,10.435,8,"James was at an amusement park on March 16, 2022, going on roller coasters and enjoying other attractions."
+conv-47,0,1,temporal,graph_only,0,0,0.0,0.0,1137.398,25,"James was motivated by winning an online gaming tournament on March 16, 2022."
+conv-47,0,1,temporal,hygram,0,0,0.0,0.0,1709.669,25,"James wanted to travel with John on next_year, but there's no specific mention of a recreational activity he was pursuing on March 16, 2022. Therefore, I do not know."
+conv-47,0,1,temporal,hygram_no_temporal,0,0,0.0,0.0,1097.266,25,"James wanted to travel with John on next_year, but there's no specific mention of a recreational activity he was pursuing on March 16, 2022. Therefore, I do not know."
+conv-47,0,2,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-47,0,2,multi_hop,vector_only,0,0,0.0,0.0,7.89,8,There is no information in the provided memory about any specific places or events where John and James planned to meet.
+conv-47,0,2,multi_hop,graph_only,0,0,0.0,0.0,1787.474,25,There is no information provided about specific places or events where John and James planned to meet.
+conv-47,0,2,multi_hop,hygram,0,0,0.0,0.0,1158.911,25,You do not know. There is no information provided about specific places or events where John and James planned to meet.
+conv-47,0,2,multi_hop,hygram_no_temporal,0,0,0.0,0.0,1134.741,25,You do not know. There is no information provided about specific places or events where John and James planned to meet.
+conv-47,0,3,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-47,0,3,multi_hop,vector_only,0,0,0.0714,0.0,13.231,8,"Based on the conversation, only James has pets. James talks about his three dogs and a sister, while there's no mention of John having any pets."
+conv-47,0,3,multi_hop,graph_only,0,0,0.0,0.0,1191.248,25,"Yes, both James and John have pets. James has dogs named Daisy, Ned, and Max. John has a dog named Daisy."
+conv-47,0,3,multi_hop,hygram,0,0,0.0,0.0,1171.329,25,"Yes, both James and John have pets. James has multiple dogs including Daisy, shepherd_dog_1, shepherd_dog_2, and three_dogs. John also has a dog named Daisy."
+conv-47,0,3,multi_hop,hygram_no_temporal,0,0,0.0,0.0,1194.799,25,"Yes, both James and John have pets. James has multiple dogs including Daisy, shepherd_dog_1, shepherd_dog_2, and three_dogs. John also has a dog named Daisy."
+conv-47,0,4,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-47,0,4,temporal,vector_only,0,0,0.0,0.0,9.553,8,The memory does not provide information about when John resumed playing drums in his adulthood.
+conv-47,0,4,temporal,graph_only,0,0,0.0,0.0,1163.985,25,"(t=3) John is working on drums. 
+
+This indicates that around time 3, which could be considered early adulthood, John started or resumed playing drums."
+conv-47,0,4,temporal,hygram,0,0,0.0,0.0,1124.841,25,The memory does not provide a specific time when John resumed playing drums in his adulthood.
+conv-47,0,4,temporal,hygram_no_temporal,0,0,0.0,0.0,1116.333,25,The memory does not provide a specific time when John resumed playing drums in his adulthood.
+conv-48,0,0,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-48,0,0,temporal,vector_only,0,0,0.1081,0.0,7.914,8,"Based on the memory, Jolene had a tough engineering project that she wrapped up last month. The specific project in January 2023 is not mentioned, but it seems to have been challenging for her."
+conv-48,0,0,temporal,graph_only,0,0,0.087,0.0,1066.315,25,"You do not know. The memory provided does not contain information about a specific project Jolene was working on in January 2023. The closest reference is to a ""tough engineering project"" mentioned, but no exact date or year is specified for this project."
+conv-48,0,0,temporal,hygram,0,0,0.1053,0.0,758.297,25,"You do not know. The memory does not provide specific details about a project Jolene was working on in January 2023, only that she had a memory of a tough engineering project at some point."
+conv-48,0,0,temporal,hygram_no_temporal,0,0,0.1053,0.0,747.476,25,"You do not know. The memory does not provide specific details about a project Jolene was working on in January 2023, only that she had a memory of a tough engineering project at some point."
+conv-48,0,1,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-48,0,1,multi_hop,vector_only,1,0,0.3,0.0,11.227,8,"Deborah's father passed away recently, and her mother passed away a few years ago."
+conv-48,0,1,multi_hop,graph_only,0,0,0.1818,0.0,1062.68,25,Deborah's mother has passed away.
+conv-48,0,1,multi_hop,hygram,0,0,0.3636,0.0,765.05,25,Deborah lost her mother to death.
+conv-48,0,1,multi_hop,hygram_no_temporal,0,0,0.3636,0.0,730.283,25,Deborah lost her mother to death.
+conv-48,0,2,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-48,0,2,temporal,vector_only,1,0,0.4286,0.0,7.851,8,Deborah's mother passed away a few years ago.
+conv-48,0,2,temporal,graph_only,0,0,0.0488,0.0,979.964,25,"Deborah's mother passed away when Deborah wore a pendant remembering her at time 19, as indicated by ""t=19 Deborah wears pendant remembering mother true."" This suggests Deborah's mother passed away around that time."
+conv-48,0,2,temporal,hygram,0,0,0.0,0.0,733.61,25,Deborah's mother passed away at time point 22.
+conv-48,0,2,temporal,hygram_no_temporal,0,0,0.0,0.0,717.629,25,Deborah's mother passed away at time point 22.
+conv-48,0,3,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-48,0,3,temporal,vector_only,0,0,0.0,0.0,9.882,8,I do not know.
+conv-48,0,3,temporal,graph_only,0,0,0.0,0.0,744.04,25,"(t=19) Deborah lost mother to true. 
+
+This indicates that Jolene's mother passed away around time point 19, according to the memory provided."
+conv-48,0,3,temporal,hygram,0,0,0.0,0.0,951.039,25,"Jolene's mother passed away at time point 22, according to the memory provided."
+conv-48,0,3,temporal,hygram_no_temporal,0,0,0.0,0.0,729.839,25,"Jolene's mother passed away at time point 22, according to the memory provided."
+conv-48,0,4,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-48,0,4,temporal,vector_only,1,0,0.6667,0.0,10.953,8,In 2010 in Paris.
+conv-48,0,4,temporal,graph_only,0,0,0.0,0.0,754.879,25,I do not know.
+conv-48,0,4,temporal,hygram,1,0,0.3077,0.0,747.668,25,Jolene's mom gifted her a pendant in Paris in 2010.
+conv-48,0,4,temporal,hygram_no_temporal,1,0,0.3077,0.0,1028.302,25,Jolene's mom gifted her a pendant in Paris in 2010.
+conv-49,0,0,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-49,0,0,multi_hop,vector_only,1,0,0.4,0.0,7.507,8,Evan drives a Prius.
+conv-49,0,0,multi_hop,graph_only,0,0,0.0,0.0,893.933,25,You do not know.
+conv-49,0,0,multi_hop,hygram,1,0,0.4,0.0,1247.282,25,Evan drives a Prius.
+conv-49,0,0,multi_hop,hygram_no_temporal,1,0,0.4,0.0,868.909,25,Evan drives a Prius.
+conv-49,0,1,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-49,0,1,multi_hop,vector_only,0,0,0.0444,0.0,7.123,8,"The memory does not specify that Evan had anything physically broken. It mentions an incident with roses and a friend's ankle being sore from an injury, but there is no indication that Evan himself had anything broken."
+conv-49,0,1,multi_hop,graph_only,0,0,0.0,0.0,820.105,25,You do not know. The memory provided does not contain any information about Evan having anything broken.
+conv-49,0,1,multi_hop,hygram,0,0,0.0,0.0,1031.251,25,I do not know.
+conv-49,0,1,multi_hop,hygram_no_temporal,0,0,0.0,0.0,849.434,25,I do not know.
+conv-49,0,2,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-49,0,2,multi_hop,vector_only,1,0,0.0952,0.0,7.118,8,Evan took his family on a road trip to Jasper and also went somewhere else with amazing views recently.
+conv-49,0,2,multi_hop,graph_only,0,0,0.0,0.0,827.557,25,"The memory does not provide specific information about where Evan has been on road trips with his family. Therefore, I do not know."
+conv-49,0,2,multi_hop,hygram,0,0,0.0,0.0,1374.428,25,Evan spent time in nature on road trips in his hometown island.
+conv-49,0,2,multi_hop,hygram_no_temporal,0,0,0.0,0.0,823.934,25,Evan spent time in nature on road trips in his hometown island where he grew up.
+conv-49,0,3,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-49,0,3,multi_hop,vector_only,1,0,0.0952,0.0,7.22,8,"Evan has owned two Priuses. The old one broke down and was sold, and he bought a new one recently."
+conv-49,0,3,multi_hop,graph_only,0,0,0.0,0.0,834.15,25,"Based on the memory, Evan has owned 1 Prius. The vehicle information is consistent from time point 1 to 22, indicating he has had the same Prius during that period."
+conv-49,0,3,multi_hop,hygram,0,0,0.0,0.0,1184.595,25,"Based on the memory, Evan has owned 1 Prius. The vehicle type is listed consistently from time t=1 to t=22, indicating he has had one Prius throughout this period."
+conv-49,0,3,multi_hop,hygram_no_temporal,0,0,0.0,0.0,823.098,25,"Based on the memory, Evan has owned 1 Prius. The vehicle type is listed consistently from time t=1 to t=22, indicating he has had one Prius throughout this period."
+conv-49,0,4,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-49,0,4,temporal,vector_only,0,0,0.0,0.0,7.086,8,"Sam started eating healthier and went hiking regularly in May 2023, but there's no specific mention of a new hobby taken up in that month."
+conv-49,0,4,temporal,graph_only,0,0,0.0,0.0,1252.568,25,You do not know. The memory provided does not contain information about any hobbies Sam took up in May 2023.
+conv-49,0,4,temporal,hygram,0,0,0.0,0.0,838.31,25,You do not know. The memory provided does not contain information about any hobbies Sam took up specifically in May 2023.
+conv-49,0,4,temporal,hygram_no_temporal,0,0,0.0,0.0,807.103,25,You do not know. The memory provided does not contain information about any hobbies Sam took up specifically in May 2023.
+conv-50,0,0,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-50,0,0,temporal,vector_only,0,0,0.0,0.0,7.525,8,Calvin first traveled to Tokyo after the tour mentioned in their conversation with Dave.
+conv-50,0,0,temporal,graph_only,0,0,0.0,0.0,925.746,25,Calvin first traveled to Tokyo at time t=3.
+conv-50,0,0,temporal,hygram,0,0,0.0,0.0,995.267,25,Calvin first traveled to Tokyo at time step 3.
+conv-50,0,0,temporal,hygram_no_temporal,0,0,0.0,0.0,835.005,25,Calvin first traveled to Tokyo at time step 3.
+conv-50,0,1,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-50,0,1,multi_hop,vector_only,0,0,0.0,0.0,7.885,8,I do not know.
+conv-50,0,1,multi_hop,graph_only,0,0,0.0,0.0,960.763,25,I do not know.
+conv-50,0,1,multi_hop,hygram,0,0,0.0,0.0,888.335,25,I do not know.
+conv-50,0,1,multi_hop,hygram_no_temporal,0,0,0.0,0.0,1127.099,25,I do not know.
+conv-50,0,2,temporal,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-50,0,2,temporal,vector_only,0,0,0.125,0.0,11.786,8,Dave saw Aerosmith perform live last weekend in Boston.
+conv-50,0,2,temporal,graph_only,0,0,0.0,0.0,853.898,25,I do not know.
+conv-50,0,2,temporal,hygram,0,0,0.0,0.0,867.666,25,I do not know.
+conv-50,0,2,temporal,hygram_no_temporal,0,0,0.0,0.0,1341.384,25,I do not know.
+conv-50,0,3,multi_hop,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-50,0,3,multi_hop,vector_only,0,0,0.0909,0.0,7.263,8,Dave has been enjoying classic rock bands recently. He particularly liked Aerosmith's performance during a tour he watched.
+conv-50,0,3,multi_hop,graph_only,0,0,0.0,0.0,863.513,25,I do not know.
+conv-50,0,3,multi_hop,hygram,0,0,0.087,0.0,829.634,25,I do not know. The memory provided does not contain any information about the bands Dave has enjoyed listening to.
+conv-50,0,3,multi_hop,hygram_no_temporal,0,0,0.087,0.0,1340.395,25,I do not know. The memory provided does not contain any information about the bands Dave has enjoyed listening to.
+conv-50,0,4,open_domain,no_memory,0,0,0.0,0.0,0.0,0,I do not know.
+conv-50,0,4,open_domain,vector_only,0,0,0.0,0.0,7.73,8,Japan
+conv-50,0,4,open_domain,graph_only,0,0,0.0,0.0,891.258,25,"Based on the memory, both Calvin and Dave want to visit Tokyo."
+conv-50,0,4,open_domain,hygram,0,0,0.0,0.0,896.173,25,Japan
+conv-50,0,4,open_domain,hygram_no_temporal,0,0,0.0,0.0,1477.326,25,Japan

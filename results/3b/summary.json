@@ -1,0 +1,84 @@
+{
+  "conditions": {
+    "no_memory": {
+      "accuracy": 0,
+      "accuracy_ci95": 0.0,
+      "hallucination": 0,
+      "f1": 0.02,
+      "latency_ms": 0.0,
+      "per_category": {
+        "multi_hop": 0,
+        "open_domain": 0,
+        "single_hop": 0,
+        "temporal": 0
+      }
+    },
+    "vector_only": {
+      "accuracy": 9.67,
+      "accuracy_ci95": 3.34,
+      "hallucination": 3.0,
+      "f1": 0.1012,
+      "latency_ms": 8.47,
+      "per_category": {
+        "multi_hop": 15.57,
+        "open_domain": 9.52,
+        "single_hop": 20.0,
+        "temporal": 3.82
+      }
+    },
+    "graph_only": {
+      "accuracy": 2.33,
+      "accuracy_ci95": 1.71,
+      "hallucination": 1.67,
+      "f1": 0.0497,
+      "latency_ms": 576.73,
+      "per_category": {
+        "multi_hop": 3.28,
+        "open_domain": 4.76,
+        "single_hop": 20.0,
+        "temporal": 0
+      }
+    },
+    "hygram": {
+      "accuracy": 4.67,
+      "accuracy_ci95": 2.39,
+      "hallucination": 2.33,
+      "f1": 0.0562,
+      "latency_ms": 570.89,
+      "per_category": {
+        "multi_hop": 6.56,
+        "open_domain": 4.76,
+        "single_hop": 20.0,
+        "temporal": 2.29
+      }
+    },
+    "hygram_no_temporal": {
+      "accuracy": 4.67,
+      "accuracy_ci95": 2.39,
+      "hallucination": 2.0,
+      "f1": 0.0555,
+      "latency_ms": 567.79,
+      "per_category": {
+        "multi_hop": 6.56,
+        "open_domain": 4.76,
+        "single_hop": 20.0,
+        "temporal": 2.29
+      }
+    }
+  },
+  "categories": [
+    "multi_hop",
+    "open_domain",
+    "single_hop",
+    "temporal"
+  ],
+  "n_rows": 1500,
+  "config": {
+    "model": "qwen2.5:3b-instruct",
+    "max_qa_per_conv": 30,
+    "seeds": [
+      0
+    ],
+    "dataset": "locomo10 (public, 10 conversations)"
+  }
+}

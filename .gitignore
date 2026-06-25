@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+runs/
+*.zip
+.ipynb_checkpoints/
+locomo10.json

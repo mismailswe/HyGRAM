@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" font-family="Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="g" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2E7D32"/></marker>
+    <marker id="x" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#9aa0a6"/></marker>
+    <marker id="b" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2E5496"/></marker>
+  </defs>
+  <style>
+    .q{fill:#16243f;font-size:21px;}
+    .nlab{font-size:19px;text-anchor:middle;fill:#16243f;}
+    .elab{font-size:15px;fill:#3a4a66;text-anchor:middle;}
+    .elabx{font-size:15px;fill:#9aa0a6;text-anchor:middle;}
+    .leg{font-size:16px;fill:#16243f;}
+  </style>
+
+  <text class="q" x="40" y="48" font-weight="bold">Query:</text>
+  <text class="q" x="120" y="48">“Which database does the user’s project store data in?”  (2-hop, time-aware)</text>
+
+  <!-- selection boundary -->
+  <rect x="60" y="95" width="560" height="300" fill="none" stroke="#2E5496" stroke-width="2" stroke-dasharray="7 6" rx="16"/>
+  <text x="70" y="118" font-size="15" fill="#2E5496">selected memory subgraph M(q)</text>
+
+  <!-- nodes -->
+  <!-- User (seed) -->
+  <circle cx="160" cy="250" r="52" fill="#1F3864" stroke="#13254a" stroke-width="2"/>
+  <text class="nlab" x="160" y="245" fill="#fff">User</text><text x="160" y="266" font-size="13" text-anchor="middle" fill="#cdd8ee">seed</text>
+  <!-- RAG project (1-hop) -->
+  <circle cx="400" cy="170" r="62" fill="#E3F1E4" stroke="#2E7D32" stroke-width="2.5"/>
+  <text class="nlab" x="400" y="160">RAG system</text><text class="nlab" x="400" y="184" font-size="15">(LangChain)</text>
+  <!-- Neo4j (2-hop) -->
+  <circle cx="560" cy="330" r="54" fill="#E3F1E4" stroke="#2E7D32" stroke-width="2.5"/>
+  <text class="nlab" x="560" y="335">Neo4j</text>
+  <!-- PyTorch (current) -->
+  <circle cx="250" cy="430" r="54" fill="#E3F1E4" stroke="#2E7D32" stroke-width="2.5"/>
+  <text class="nlab" x="250" y="435">PyTorch</text>
+  <!-- TensorFlow (superseded) -->
+  <circle cx="820" cy="250" r="58" fill="#f1f1f1" stroke="#9aa0a6" stroke-width="2" stroke-dasharray="6 5"/>
+  <text class="nlab" x="820" y="246" fill="#9aa0a6">TensorFlow</text><text x="820" y="268" font-size="13" text-anchor="middle" fill="#9aa0a6">superseded</text>
+
+  <!-- edges valid (green) -->
+  <line x1="208" y1="232" x2="345" y2="190" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#g)"/>
+  <text class="elab" x="270" y="195">current_project (t2)</text>
+  <line x1="438" y1="220" x2="525" y2="295" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#g)"/>
+  <text class="elab" x="520" y="245">stores_data_in (t2)</text>
+  <line x1="192" y1="296" x2="235" y2="380" stroke="#2E7D32" stroke-width="2.5" marker-end="url(#g)"/>
+  <text class="elab" x="150" y="360">currently_uses (t3)</text>
+
+  <!-- edge superseded (grey dashed) -->
+  <line x1="210" y1="232" x2="765" y2="248" stroke="#9aa0a6" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#x)"/>
+  <text class="elabx" x="540" y="205">previously_used (t1) — t_end set at t3</text>
+
+  <!-- legend -->
+  <text class="leg" x="60" y="470" font-weight="bold">Legend</text>
+  <circle cx="80" cy="500" r="11" fill="#1F3864"/><text class="leg" x="100" y="505">query seed (dense vector match)</text>
+  <circle cx="80" cy="532" r="11" fill="#E3F1E4" stroke="#2E7D32" stroke-width="2"/><text class="leg" x="100" y="537">currently-valid node reached by traversal (in M(q))</text>
+  <circle cx="80" cy="564" r="11" fill="#f1f1f1" stroke="#9aa0a6" stroke-width="2" stroke-dasharray="4 3"/><text class="leg" x="100" y="569">superseded fact — excluded by temporal consolidation</text>
+  <line x1="64" y1="596" x2="96" y2="596" stroke="#2E5496" stroke-width="2" stroke-dasharray="6 5"/><text class="leg" x="105" y="601">subgraph injected into the prompt; answer = “Neo4j” via User→RAG→Neo4j</text>
+</svg>
